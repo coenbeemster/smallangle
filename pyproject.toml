@@ -4,10 +4,10 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = ["numpy>=2.5.5", "pandas>=3.1.1"]
+dependencies = ["click>=8.5.1", "numpy>=2.5.5", "pandas>=3.1.1"]
 
 [project.scripts]
-smallangle = "smallangle:main"
+smallangle = "smallangle.smallangle:cmd_group"
 
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
