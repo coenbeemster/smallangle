@@ -14,10 +14,12 @@ def cmd_group():
     "-n",
     "--number",
     default=10,
-    help="Number of steps between 0 and 2π sin.",
+    help="Number of steps between sin(0) --> sin(2π).",
     show_default=True,
+    type=int,
 )
 def sin(number):
+    """Outputs sin(number) in radial."""
     x = np.linspace(0, 2 * pi, number)
     df = pd.DataFrame({"x": x, "sin (x)": np.sin(x)})
     print(df)
@@ -28,10 +30,11 @@ def sin(number):
     "-n",
     "--number",
     default=10,
-    help="Number of steps between 0 and 2π sin.",
+    help="Number of steps between tan(0) --> tan(2π).",
     show_default=True,
 )
 def tan(number):
+    """Outputs tan(number) in radial."""
     x = np.linspace(0, 2 * pi, number)
     df = pd.DataFrame({"x": x, "tan (x)": np.tan(x)})
     print(df)
